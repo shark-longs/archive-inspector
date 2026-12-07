@@ -1,0 +1,5 @@
+dist/
+*.pdb
+*.log
+*.tmp
+.vs/
